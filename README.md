@@ -16,16 +16,6 @@ Each neuron uses the sigmoid activation function.
 
 The network is trained using gradient descent.
 
-What I learned
-
-While working on this project, I learned how to:
-
-- Calculate neuron outputs using weights and bias.
-- Implement the sigmoid function.
-- Calculate gradients.
-- Update weights during training.
-- Combine multiple neurons into one network.
-
 Result
 
 The network successfully learned the XOR operation and correctly classified all four input combinations.
